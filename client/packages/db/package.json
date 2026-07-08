@@ -31,7 +31,7 @@
   "dependencies": {
     "@acme/openbrief-content": "workspace:*",
     "@vercel/postgres": "^0.10.0",
-    "drizzle-orm": "^0.44.7",
+    "drizzle-orm": "^0.45.2",
     "drizzle-zod": "^0.8.3",
     "zod": "catalog:"
   },

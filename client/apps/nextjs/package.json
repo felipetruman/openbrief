@@ -27,7 +27,7 @@
     "@trpc/tanstack-react-query": "catalog:",
     "@vercel/analytics": "^2.0.1",
     "better-auth": "catalog:",
-    "next": "^16.0.9",
+    "next": "^16.2.6",
     "react": "catalog:react19",
     "react-dom": "catalog:react19",
     "superjson": "2.2.3",
